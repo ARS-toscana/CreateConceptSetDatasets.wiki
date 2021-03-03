@@ -1,5 +1,6 @@
 # CreateConceptSetDatasets
 
+
 ## Context
 A *concept set* is a set of medical concepts (eg the concept set "Diabetes" may contain the two concepts "type 2 diabetes" and "type 1 diabetes"). Each concept can be projected to codes in multiple coding systems (for instance, "ICD10", or "ATC"). Each concept set is associated to a data domain in the medical field (eg "diagnosis" or "medication") ([Avillach et al, JAMIA 2013](https://pubmed.ncbi.nlm.nih.gov/22955495/)). 
 CreateConceptSetDatasets is useful when records corresponding to a collection of concept sets must be retrieved from (at least) one data source containing multiple tables, each associated to several data domains, and each containing at least a column of medical codes. This is a circumstance that occurs regularly in the context of multi-database studies. Retrieving records corresponding to concept sets is the first steps in the process of creating study variables based on the data sources (Gini et al, eGEMS 2016), and is facilitated when the data sources are converted into a same common data model ([Gini et al, CPT 2020](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7484985/)).
@@ -41,3 +42,27 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
 ##	Structure of output
 
 One dataset per concept set. The dataset of a concept set is the union of the selections of the input data tables which match the codes in the concept set. The data model of the output is the union of the data models of the input, except for the name of the columns listed in the option codvar and (optionally) in the option rename_col.
+
+## Requirements
+
+ To run the script at least the **version 4.0.0 of the program R** is required
+
+**RStudio** must be **version 1.2.5019 or more**
+
+ The package **data.table** must be **version 1.12.8 or more**
+
+## How to run the example
+
+1. Go in the **code** section of the repository. 
+
+2. Click on the green button **"Code"** and choose **Dowload ZIP** to download the whole content in you local computer.
+
+3. Once the folder is unzipped you will find inside the "example" folder:
+   - the **to_run.R** file
+   - the **"p_"** folders containing the main programming files
+   - the **"i_"** folder containing the input files
+   - the **"g_"** folders containing the generated output (that can be delete as automatically generated every time you run the script)
+
+4. Open the **to_run** script, select all the content and press the **run** command on the upper right part of the screen. (or press Ctrl+Shift+Enter key combination)
+
+5. In the R console (bottom left) the script progress is shown. 
