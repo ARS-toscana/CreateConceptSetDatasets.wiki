@@ -28,7 +28,7 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
 - [x] YYYYMMDD
 
 -	**rename_col** (optional) this is a list of 3-level lists; each 3-level list contains acolumn name for each input table of data (associated to a data domain) to be renamed in the output (for instance: the personal identifier, or the date); in the output all the columns will be renamed with the name of the list.
--	**concept_set_domains* a 2-level list containing, for each concept set, the corresponding domain 
+-	**concept_set_domains** a 2-level list containing, for each concept set, the corresponding domain 
 -	**concept_set_codes** a 3-level list containing, for each concept set, for each coding system, the list of the corresponding codes to be used as inclusion criteria for records: records must be included if the their code(s) starts with at least one string in this list; the match is executed ignoring points 
 -	**concept_set_codes_excl** (optional) a 3-level list containing, for each concept set, for each coding system, the list of the corresponding codes to be used as exclusion criteria for records: records must be excluded if the their code(s) starts with at least one string in this list; the match is executed ignoring points
 -	**concept_set_names** (optional) a vector containing the names of the concept sets to be processed; if this is missing, all the concept sets included in the previous lists are processed
