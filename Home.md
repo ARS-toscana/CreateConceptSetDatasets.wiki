@@ -15,7 +15,7 @@ The function CreateConceptSetDatasets inspects a set of input tables af data and
 Input is a set of data tables that contain healthcare data, each pertaining to one or more data domains. Each dataset must have at least one column containing codes in a coding system, such as ICD9 or ATC.
 
 - **dataset** a 2-level list containing, for each domain, the names of the corresponding tables of data
-- **codvar** a 2 level list containing, for each table of data, the name of the column containing the codes of interest
+- **codvar** a 2 level list containing, for each table of data, the name of the column containing the codes of interest. The character "*" inside a code is taken as a wildcard.
 - **datevar** (optional): a 2-level list containing, for each input table of data, the name(s) of the column(s) containing dates (only if extension=”csv”), to be saved as dates in the output
 - **numericvar** (optional): a 2-level list containing, for each input table of data, the name(s) of the column(s) containing numbers (only if extension=”csv”), to be saved as a number in the output
 -	**EAVtables** (optional): a 2-level list specifying, for each domain, tables in a Entity-Attribute-Value structure; each table is listed with the name of two columns: the one contaning attributes and the one containing values
