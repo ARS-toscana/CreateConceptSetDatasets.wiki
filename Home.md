@@ -140,7 +140,7 @@ PERSON0010,20050510,F2r4.r5,READ
 
 ##      Example 2
 
-A more complex example can be found [here](https://github.com/ARS-toscana/CreateConceptSetDatasets/tree/main/example).
+A more complex example can be found [here](https://github.com/ARS-toscana/CreateConceptSetDatasets/tree/main/example), where the input are multiple tables converted to the ConcePTION Common Data Model.
 
 ## Note on the use of this function to support multiple common data models in a same script
 
