@@ -53,7 +53,7 @@ One dataset per concept set. The dataset of a concept set is the union of the se
 
 ##      Example 1
 
-One single input table, named EVENTS.csv:
+One single input table, named EVENTS.csv, contains diagnostic codes in ICD9 and READ, associated to persons:
 
 ```
 person_id,start_date_record,event_code,event_record_vocabulary
@@ -71,7 +71,7 @@ PERSON0010,20050510,F2r4.r5,READ
 PERSON0010,20050510,F24..,READ
 ```
 
-Two concept sets A and B:
+Two concept sets A and B are specified, both in the domain 'Diagnosis':
 
 ```R
 concept_sets_of_our_study <- c("A","B")
@@ -88,7 +88,7 @@ concept_set_codes_our_study[["B"]][["ICD9"]] <- c("1534")
 concept_set_codes_our_study[["B"]][["READ"]] <- c("F2.4")
 ```
 
-The data model of the input table is stored in the corresponding lists:
+The data model of the input table is stored in the appropriate lists:
 
 ```R
 INPUT_tables <- vector(mode = "list")
