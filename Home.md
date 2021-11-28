@@ -53,7 +53,7 @@ One dataset per concept set. The dataset of a concept set is the union of the se
 
 ##      Example 1
 
-input table named EVENTS.csv:
+One single input table, named EVENTS.csv:
 
 ```
 person_id,start_date_record,event_code,event_record_vocabulary
@@ -71,7 +71,7 @@ PERSON0010,20050510,F2r4.r5,READ
 PERSON0010,20050510,F24..,READ
 ```
 
-setting the concept sets:
+Two concept sets A and B:
 
 ```R
 concept_sets_of_our_study <- c("A","B")
@@ -88,7 +88,7 @@ concept_set_codes_our_study[["B"]][["ICD9"]] <- c("1534")
 concept_set_codes_our_study[["B"]][["READ"]] <- c("F2.4")
 ```
 
-setting the data model of the input table:
+The data model of the input table is stored in the corresponding lists:
 
 ```R
 INPUT_tables <- vector(mode = "list")
@@ -101,7 +101,7 @@ INPUT_coding_system_cols<- vector(mode = "list")
 INPUT_coding_system_cols[["Diagnosis"]][["EVENTS"]] = "event_record_vocabulary"
 ```
 
-command
+The function is invoked:
 
 ```R
 CreateConceptSetDatasets(dataset = INPUT_tables,
@@ -117,7 +117,9 @@ CreateConceptSetDatasets(dataset = INPUT_tables,
 )
 ```
 
-output: dataset A
+The output is two datasets:
+
+dataset A...
 
 ```
 person_id,start_date_record,event_code,event_record_vocabulary
@@ -127,7 +129,7 @@ PERSON0006,20170509,F27sb,READ
 PERSON0007,20050817,F27.b0,READ
 ```
 
-output: dataset B
+...and dataset B
 
 ```
 person_id,start_date_record,event_code,event_record_vocabulary
