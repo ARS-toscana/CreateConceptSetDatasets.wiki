@@ -145,9 +145,9 @@ A more complex example can be found [here](https://github.com/ARS-toscana/Create
 ## Note on the use of this function to support multiple common data models in a same script
 
 A script using this function to retrieve concept set datasets from two common data models can be structured as follows
-- set once and for all the parameters capturing the concept sets
-- set two families of parameters capturing the data model of the input tables, one per common data model
-- set the call to the function conditional on the common data model
+- assign once and for all the parameters capturing the concept sets
+- assign two families of parameters capturing the data model of the input tables, one per common data model
+- the function must be called <i>conditional on the common data model</i> of the input tables, that can be retrieved from metadata or from the user
 
 
 
