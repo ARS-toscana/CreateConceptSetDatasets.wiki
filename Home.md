@@ -34,8 +34,8 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
    -	**concept_set_codes** a 3-level list containing, for each concept set, for each coding system, the list of the corresponding codes to be used as inclusion criteria for records: records must be included if the their code(s) starts with at least one string in this list; the match is executed ignoring points, unless the option vocabularies_with_dot_wildcard is specified (see below)
    -	**concept_set_codes_excl** (optional) a 3-level list containing, for each concept set, for each coding system, the list of the corresponding codes to be used as exclusion criteria for records: records must be excluded if the their code(s) starts with at least one string in this list; the match is executed ignoring points
    -	**concept_set_names** (optional) a vector containing the names of the concept sets to be processed; if this is missing, all the concept sets included in the previous lists are processed
-   - **vocabularies_with_dot_wildcard** (optional) a list containing the coding systems where the dot ',' must be considered a wildcard (by default, dots are ignored)
-   - **vocabularies_with_keep_dot** (optional) a list containing the vocabularies in which treat the character dot in codes as itself
+   - **vocabularies_with_dot_wildcard** (optional) a list containing the coding systems where the dot '.' must be considered a wildcard (by default, dots are ignored)
+   - **vocabularies_with_keep_dot** (optional) a list containing the coding systems where the dot '.' must be considered as itself
    - **vocabularies_with_exact_search** (optional) a list containing the vocabularies in which the codes must match exactly
    
 - **parameters indicating how the output must be formatted** 
