@@ -21,7 +21,6 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
    - **dataset** a 2-level list containing, for each domain, the names of the corresponding tables of data
    - **codvar** a 2 level list containing, for each table of data, the name of the column containing the codes of interest. The character "*" inside a code is taken as a wildcard.
    - **datevar** (optional): a 2-level list containing, for each input table of data, the name(s) of the column(s) containing dates (only if extension=”csv”), to be saved as dates in the output
-   - **numericvar** (optional): a 2-level list containing, for each input table of data, the name(s) of the column(s) containing numbers (only if extension=”csv”), to be saved as a number in the output
    -	**EAVtables** (optional): a 2-level list specifying, for each domain, tables in a Entity-Attribute-Value structure; each table is listed with the name of two columns: the one contaning attributes and the one containing values
    -	**EAVattributes** (optional): a 3-level list specifying, for each domain and table in a Entity-Attribute-Value structure, the attributes whose values should be browsed to retrieve codes belonging to that domain; each attribute is listed along with its coding system  
    -	**dateformat** (optional): a string containing the format of the dates in the input tables of data (only if -datevar- is indicated); the string must be in one of the following: YYMMDD, yymmdd, YYMMDD, DDMMYY, YYYYMMDD
