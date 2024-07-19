@@ -48,6 +48,7 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
    -	**discard_from_environment** (optional) a logical parameter, by default set to FALSE. If it is TRUE, the output datasets are removed from the global environment
    -	**dirinput** (optional) the directory where the input tables of data are stored. If not provided the working directory is considered.
    -	**diroutput** (optional) the directory where the output concept sets datasets will be saved. If not provided the working directory is considered.
+ -	**output_extension** (optional) the extension of the output tables of data (RData is the default. Also rds and qs are supported). In case the chosen extension is qs, final datasets are compressed and  computation time decrease
 
 ##	Structure of output
 
