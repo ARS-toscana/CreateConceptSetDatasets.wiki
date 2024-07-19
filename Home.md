@@ -49,6 +49,7 @@ Input is a set of data tables that contain healthcare data, each pertaining to o
    -	**dirinput** (optional) the directory where the input tables of data are stored. If not provided the working directory is considered.
    -	**diroutput** (optional) the directory where the output concept sets datasets will be saved. If not provided the working directory is considered.
    -	**output_extension** (optional) the extension of the output tables of data (RData is the default. Also rds and qs are supported). In case the chosen extension is qs, final datasets are compressed and  computation time decrease
+   -	**add_conceptset_name**  (optional) to add a column with the name of the conceptset 
 
 ##	Structure of output
 
